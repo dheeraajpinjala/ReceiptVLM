@@ -22,6 +22,8 @@ never leave the machine. A Streamlit app gives a spending dashboard on top.
 
 Built as a CS6140 (Machine Learning) project at Northeastern University.
 
+**Live demo:** [huggingface.co/spaces/rexremigius1/ReceiptVLM](https://huggingface.co/spaces/rexremigius1/ReceiptVLM)
+
 ## Results
 
 Per-field micro-F1 on the 472-receipt WildReceipt test set (95% bootstrap CI):
@@ -143,7 +145,8 @@ serve.py       FastAPI serving layer (+ app/streamlit_app.py front end)
 
 The MLX stack above is Apple-Silicon-only, so it cannot be hosted anywhere but a Mac. For
 a public always-on demo there is a second path: a Gradio app on **ZeroGPU**, which is free
-(the GPU quota is charged to the visitor, not the owner) but CUDA- and Gradio-only.
+(the GPU quota is charged to the visitor, not the owner) but CUDA- and Gradio-only. The live
+Space is at https://huggingface.co/spaces/rexremigius1/ReceiptVLM.
 
 ```bash
 pip install -r requirements-spaces.txt              # separate from requirements.txt on purpose
